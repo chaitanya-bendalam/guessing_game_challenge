@@ -10,7 +10,7 @@
     "url": "https://github.com/chaitu0609/guessing_game_challenge/issues"
   },
   "dependencies": {
-    "@hapi/hapi": "^20.1.4",
+    "@hapi/hapi": "^21.4.8",
     "@hapi/inert": "^6.0.3",
     "@hapi/vision": "^6.1.0"
   },
