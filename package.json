@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@hapi/hapi": "^20.1.4",
-    "@hapi/inert": "^6.0.3",
+    "@hapi/inert": "^7.1.1",
     "@hapi/vision": "^6.1.0"
   },
   "devDependencies": {},
